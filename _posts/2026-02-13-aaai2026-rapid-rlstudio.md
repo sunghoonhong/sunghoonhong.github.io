@@ -6,7 +6,7 @@ description: "RAPID and RL-Studio — industrial automation and RL experimentati
 description_ko: "RAPID와 RL-Studio — 산업 자동화와 강화학습 실험 플랫폼"
 date: 2026-02-13
 tags: [reinforcement learning, multi-agent, physical AI, industrial automation, publication]
-thumbnail: /assets/img/aaai26_rapid.gif
+thumbnail: /assets/img/publication_preview/aaai26_rapid.gif
 ---
 
 <div class="lang-en" markdown="1">

@@ -9,6 +9,7 @@ let getLang = () => {
 let setLang = (lang) => {
   localStorage.setItem("lang", lang);
   document.documentElement.setAttribute("data-lang", lang);
+  document.documentElement.setAttribute("lang", lang);
 };
 
 let toggleLang = () => {
