@@ -1,0 +1,8 @@
+{% comment %}
+  Renders a post description in both languages when the post has `description_ko`.
+{% endcomment %}
+{%- if include.post.description_ko -%}
+  <span class="lang-en">{{ include.post.description }}</span><span class="lang-ko">{{ include.post.description_ko }}</span>
+{%- else -%}
+  {{ include.post.description }}
+{%- endif -%}

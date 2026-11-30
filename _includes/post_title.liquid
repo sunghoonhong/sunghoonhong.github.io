@@ -1,0 +1,9 @@
+{% comment %}
+  Renders a post title in both languages when the post has `title_ko`.
+  The language switcher (html[data-lang]) shows only one of the two spans.
+{% endcomment %}
+{%- if include.post.title_ko -%}
+  <span class="lang-en">{{ include.post.title }}</span><span class="lang-ko">{{ include.post.title_ko }}</span>
+{%- else -%}
+  {{ include.post.title }}
+{%- endif -%}

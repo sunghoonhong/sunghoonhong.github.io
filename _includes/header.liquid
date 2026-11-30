@@ -126,10 +126,12 @@
             </li>
           {% endif %}
           <!-- Language Toggle -->
-          <li class="toggle-container">
-            <button id="lang-toggle" title="Switch language">
-              <span id="lang-toggle-to-ko">한국어</span>
-              <span id="lang-toggle-to-en">EN</span>
+          <li class="nav-item">
+            <button id="lang-toggle" title="Switch language" aria-label="Switch language">
+              <span class="nav-link">
+                <span id="lang-toggle-to-ko" lang="ko">한국어</span>
+                <span id="lang-toggle-to-en">EN</span>
+              </span>
             </button>
           </li>
           {% if site.enable_darkmode %}

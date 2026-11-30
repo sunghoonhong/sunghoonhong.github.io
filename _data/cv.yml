@@ -12,11 +12,11 @@
   type: time_table
   contents:
     - title: M.S.
-      institution: Korea Advanced Insitute of Science and Technology, Seoul, Korea
+      institution: Korea Advanced Institute of Science and Technology, Seoul, Korea
       year: 2020 - 2022
       description:
         - Advised by Prof. Kee-Eung Kim
-        - Reseach on Deep Reinforcement Learning
+        - Research on Deep Reinforcement Learning
     - title: B.S.
       institution: Yonsei University, Seoul, Korea
       year: 2014 - 2020
@@ -54,7 +54,7 @@
     - title: Deep Reinforcement Learning
       items:
         - Environment Design & Shaping
-        - Offline-to-Online Reinforcment Learning
+        - Offline-to-Online Reinforcement Learning
         - Search-Guided Reinforcement Learning
     - title: Vision-Language-Action Model
       items:
